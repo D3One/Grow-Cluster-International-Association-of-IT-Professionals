@@ -1,125 +1,112 @@
-<p align="center">
-  <img src="assets/logo-wordmark.svg" alt="Grow Cluster Inspired logo" width="780" />
-</p>
+# <div align="center">Grow Cluster / IAITP — Premium Association Hub</div>
 
-<p align="center">
-  <img src="assets/hero-banner.svg" alt="Hero banner" width="100%" />
-</p>
+<div align="center">
 
-<h1 align="center">Ivan Piskunov · Product Security Leadership & Global IT Community</h1>
+<img src="./assets/hero-premium.svg" alt="Grow Cluster premium hero banner" width="100%" />
 
-<p align="center">
-  A polished GitHub repository concept inspired by the visual language and international positioning
-  of the <b>International Association of IT Professionals / Grow Cluster</b>.
-</p>
+<br/>
 
-<p align="center">
-  <a href="docs/about-ivan.md"><b>About Ivan</b></a> ·
-  <a href="docs/association.md"><b>Association</b></a> ·
-  <a href="docs/publications.md"><b>Publications</b></a> ·
-  <a href="docs/books-and-guides.md"><b>Books & Guides</b></a> ·
-  <a href="docs/knowledge-base.md"><b>Knowledge Base</b></a> ·
-  <a href="docs/link-hub.md"><b>Link Hub</b></a>
-</p>
+<a href="./docs/membership.md"><img src="https://img.shields.io/badge/Membership_Path-Gold_Standard-111827?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0B1220&color=B9852F" alt="Membership Path badge" /></a>
+<a href="./docs/governance-and-documents.md"><img src="https://img.shields.io/badge/Official_Documents-Charter_%26_Statutes-111827?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0B1220&color=B9852F" alt="Official Documents badge" /></a>
+<a href="./docs/members-and-community.md"><img src="https://img.shields.io/badge/Members_Community-Networking_%26_Mentoring-111827?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0B1220&color=B9852F" alt="Members Community badge" /></a>
+<a href="./docs/ivan-piskunov.md"><img src="https://img.shields.io/badge/Ivan_Piskunov-Association_Leader-111827?style=for-the-badge&logo=aboutdotme&logoColor=white&labelColor=0B1220&color=B9852F" alt="Ivan Piskunov badge" /></a>
+
+</div>
 
 ---
+
+<div align="center">
+  <b>An association-first repository hub focused on Grow Cluster / IAITP:</b><br/>
+  mission, membership path, official documents, member value, and leadership positioning.<br/>
+  <sub>Ivan Piskunov is presented here as one of the visible leaders and public advocates of the association.</sub>
+</div>
+
+<br/>
 
 ## Why this repository exists
 
-This repo is designed as a **public profile hub**: a place where technical achievements, long-form writing,
-community positioning, books, and knowledge assets can live together in a clean, high-trust format.
+This repository is intentionally centered on the **association first**.
 
-It is intentionally built around three ideas:
+It is designed to help a visitor quickly understand:
 
-- **professional credibility**
-- **international positioning**
-- **clear cross-linking between your best public assets**
+- what Grow Cluster / IAITP is
+- how the association positions itself internationally
+- what the membership path looks like
+- what documents support its legal and organizational framing
+- what kind of professionals it aims to bring together
+- how Ivan Piskunov fits into the picture as one of the association’s visible leaders and public-facing contributors
 
----
+<br/>
 
-## Visual motif
+<div align="center">
+  <a href="./docs/about-association.md"><img src="https://img.shields.io/badge/Open-About_the_Association-F8FAFC?style=for-the-badge&logo=files&logoColor=0B1220&labelColor=F8FAFC&color=F8FAFC" alt="Open About the Association" /></a>
+  <a href="./docs/membership.md"><img src="https://img.shields.io/badge/Open-How_to_Join-F8FAFC?style=for-the-badge&logo=gitbook&logoColor=0B1220&labelColor=F8FAFC&color=F8FAFC" alt="Open How to Join" /></a>
+  <a href="./docs/governance-and-documents.md"><img src="https://img.shields.io/badge/Open-Official_Documents-F8FAFC?style=for-the-badge&logo=googledocs&logoColor=0B1220&labelColor=F8FAFC&color=F8FAFC" alt="Open Official Documents" /></a>
+</div>
 
-<p align="center">
-  <img src="assets/association-illustration.png" alt="Association-inspired illustration" width="72%" />
-</p>
+<br/>
 
-The design direction follows a premium association-style aesthetic:
-dark navy backgrounds, warm gold highlights, structured sections, and navigation that feels more like a
-curated portfolio than a random link dump.
+<img src="./assets/divider-premium.svg" alt="Divider" width="100%" />
 
-> Replace any wording, images, or links as needed before publishing.  
-> This starter pack is meant to save you time and give you a strong first structure.
+## Quick navigation
 
----
+| Section | Purpose |
+|---|---|
+| [About the Association](./docs/about-association.md) | Mission, positioning, and why the association exists |
+| [Membership Path](./docs/membership.md) | Admissions, evaluation logic, documents, and certificate flow |
+| [Governance & Documents](./docs/governance-and-documents.md) | Charter, statutes, transparency, and fraud warning |
+| [Members & Community](./docs/members-and-community.md) | Community value, networking, mentoring, and member-facing benefits |
+| [Ivan Piskunov](./docs/ivan-piskunov.md) | Association leadership positioning and how Ivan can help with the path |
+| [Featured Achievements](./docs/featured-achievements.md) | Selected writing, books, knowledge base, and public work |
+| [Publications & Link Hub](./docs/publications-and-links.md) | Centralized external links to articles, books, and repositories |
+| [Setup / GitHub Metadata](./SETUP.md) | Repo naming, description, topics, and customization notes |
 
-## Core sections
+<br/>
 
-### 1) Personal positioning
-Start with your strongest public-facing message:
-who you are, what you build, what domains you lead, and why your work matters internationally.
+## Featured highlights
 
-→ [Open About Ivan](docs/about-ivan.md)
+<div align="center">
+  <img src="./assets/card-membership.svg" alt="Membership card" width="31%" />
+  <img src="./assets/card-documents.svg" alt="Documents card" width="31%" />
+  <img src="./assets/card-leadership.svg" alt="Leadership card" width="31%" />
+</div>
 
-### 2) Association-inspired positioning
-Use the Grow Cluster / IAITP angle to frame yourself through community, standards, access,
-global networking, and professional recognition.
+### 1) Membership is not framed as open-to-anyone
+The association should be presented as selective and merit-based.  
+The core message: **membership is reviewed, not handed out by default**.
 
-→ [Open Association page](docs/association.md)
+### 2) Official documents matter
+Visitors should see that the association references a charter / constitution and presents formal pages for documents and structure.
 
-### 3) Publications and thought leadership
-Bring together writing from **Xakep**, **Medium**, **DEV**, and your public materials in one place.
+### 3) Ivan is shown as a leader, not the sole subject
+This repository keeps the spotlight on the association while still showing Ivan as:
+- one of its visible leaders
+- a guide for applicants
+- a public advocate for international positioning
+- a technical and professional signal within the ecosystem
 
-→ [Open Publications](docs/publications.md)
+<br/>
 
-### 4) Books and practical guides
-Showcase long-form educational assets, including your Kubernetes security guide and related materials.
+## Association-first call to action
 
-→ [Open Books & Guides](docs/books-and-guides.md)
+If you are a strong IT professional with real experience, tangible achievements, and a serious profile, this repository is meant to help you understand whether Grow Cluster / IAITP is the right fit for you.
 
-### 5) Product Security Knowledge Base
-Connect your GitBook knowledge system to the rest of your public footprint.
+Start here:
 
-→ [Open Knowledge Base](docs/knowledge-base.md)
+- [Read what the association is about](./docs/about-association.md)
+- [Review the membership path](./docs/membership.md)
+- [Check the documents and governance pages](./docs/governance-and-documents.md)
+- [Contact Ivan through the channels listed in the docs if you want help preparing your profile](./docs/ivan-piskunov.md)
 
-### 6) Master link hub
-Keep all public links, platform URLs, and profile references in one clean directory.
+<br/>
 
-→ [Open Link Hub](docs/link-hub.md)
+## External official references
 
----
+- Official association home: <https://growcluster.com/en/>
+- Members page: <https://growcluster.com/en/members-of-the-association/>
+- Statutes / charter page: <https://growcluster.com/en/statutes-of-the-association/>
+- Ivan’s association page: <https://growcluster.com/ivan-piskunov/>
 
-## Suggested repository description
+<br/>
 
-> Premium portfolio hub for Ivan Piskunov — Product Security, DevSecOps, Cloud Security, publications, books, and Grow Cluster / IAITP-inspired international positioning.
-
----
-
-## Suggested GitHub topics
-
-`product-security` · `devsecops` · `cloud-security` · `application-security` · `appsec` · `api-security` · `secure-sdlc` · `kubernetes-security` · `security-leadership` · `cybersecurity`
-
----
-
-## Publishing notes
-
-1. Create a new GitHub repository.
-2. Upload everything from this package.
-3. Set the repo description and topics from `SETUP.md`.
-4. Replace or refine the top-level copy.
-5. Pin the repository on your GitHub profile.
-6. Cross-link it from DEV, Medium, LinkedIn, GitBook, and the existing personal repo.
-
-<p align="center">
-  <img src="assets/footer-divider.svg" alt="divider" width="100%" />
-</p>
-
-<p align="center">
-  <b>Explore</b> ·
-  <a href="docs/about-ivan.md">About Ivan</a> ·
-  <a href="docs/association.md">Association</a> ·
-  <a href="docs/publications.md">Publications</a> ·
-  <a href="docs/books-and-guides.md">Books & Guides</a> ·
-  <a href="docs/knowledge-base.md">Knowledge Base</a> ·
-  <a href="docs/link-hub.md">Link Hub</a> ·
-  <a href="SETUP.md">Setup</a>
-</p>
+<img src="./assets/footer-premium.svg" alt="Premium footer" width="100%" />

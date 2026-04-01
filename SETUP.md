@@ -1,58 +1,80 @@
-# Setup
+# Setup / GitHub Metadata
 
-## Suggested repository names
+## Recommended repository names
 
-- `ivanpiskunov-global-profile`
-- `ivanpiskunov-security-portfolio`
-- `grow-cluster-inspired-profile`
-- `ivanpiskunov-product-security-hub`
+### Best fit
+- `grow-cluster-premium-hub`
+- `grow-cluster-association-hub`
+- `grow-cluster-membership-hub`
+
+### If you want a more personal + association hybrid
+- `ivan-piskunov-grow-cluster-hub`
+- `ivan-piskunov-association-profile`
 
 ---
 
-## Suggested repository description options
+## Recommended description options
 
 ### Option 1
-Premium portfolio hub for Ivan Piskunov — Product Security, DevSecOps, Cloud Security, publications, books, and Grow Cluster / IAITP-inspired international positioning.
+Premium association-first hub for Grow Cluster / IAITP with membership path, official documents, member value, and Ivan Piskunov as one of the association’s visible leaders.
 
 ### Option 2
-Public profile repository for Ivan Piskunov featuring Product Security leadership, DevSecOps, cloud security writing, books, and a curated knowledge base.
+A premium GitHub hub focused on Grow Cluster / IAITP: mission, membership review, official documents, community value, and international professional positioning.
 
 ### Option 3
-A premium GitHub profile hub for Ivan Piskunov: Product Security, AppSec, DevSecOps, cloud security, publications, and international professional positioning.
+Association-first repository for Grow Cluster / IAITP featuring admissions logic, statutes, member value, and Ivan Piskunov’s leadership and public technical work.
 
 ### Option 4
-Internationally positioned portfolio hub for Ivan Piskunov combining Product Security expertise, public writing, books, and curated knowledge assets.
+International association hub for Grow Cluster / IAITP with premium README design, official links, membership guidance, and supporting professional materials.
 
 ---
 
-## Suggested GitHub topics
+## Recommended GitHub topics
 
-Primary set:
-- `product-security`
-- `devsecops`
-- `cloud-security`
-- `application-security`
-- `appsec`
-- `api-security`
-- `secure-sdlc`
-- `kubernetes-security`
-- `security-leadership`
-- `cybersecurity`
+Primary:
+- grow-cluster
+- iaitp
+- it-association
+- professional-association
+- membership-review
+- international-networking
+- product-security
+- devsecops
+- cloud-security
+- appsec
 
-Alternative additions:
-- `technical-writing`
-- `knowledge-base`
-- `security-architecture`
-- `software-supply-chain-security`
-- `container-security`
-- `career-portfolio`
+Optional:
+- secure-sdlc
+- knowledge-base
+- cybersecurity-writing
+- technical-author
+- community-leadership
+- eb1a-positioning
 
 ---
 
-## Recommended repo settings
+## Premium README styling notes
 
-- Pin this repository on your GitHub profile
-- Add a short website URL if you later publish the repo with GitHub Pages
-- Use the hero banner from `assets/hero-banner.svg` as part of your README preview
-- Keep the `Link Hub` page updated whenever a new article or book goes live
-- Cross-link this repo from your existing GitHub profile repo, DEV, Medium, and GitBook
+- dark visual theme
+- gold accent color
+- clear hierarchy
+- association-first narrative
+- Ivan as leader / guide, not the sole subject
+- formal documents and membership path surfaced early
+- external official links kept visible
+
+---
+
+## Suggested next edits
+
+1. Replace any placeholder wording with your exact preferred title inside the association  
+2. Add your preferred Telegram / contact CTA  
+3. Add a screenshot block if you want a more documentary feel  
+4. Pin the repository on your GitHub profile  
+5. Keep the official association website as the final source of truth for documents and payments
+
+---
+
+## Footer suggestion
+
+> Association-first public hub curated by Ivan Piskunov. For official verification, documents, and membership processing, use the official Grow Cluster / IAITP website and official contacts.
